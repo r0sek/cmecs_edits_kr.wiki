@@ -1,6 +1,6 @@
 CMECS follows a Dynamic Standard Process to review and adopt changes that are proposed by the CMECS user community when necessary. More information about CMECS maintenance can be found on the [NOAA National Centers for Environmental Information (NCEI) CMECS webpage](https://www.ncei.noaa.gov/products/coastal-marine-ecological-classification-standard) under the Vocabulary Maintenance section, along with instructions for proposing revisions to CMECS and a webform for submitting proposals.
 
-# What types of changes can be proposed?
+## What types of changes can be proposed?
 Proposed changes may include:
 * Minor edits, including corrections of typographical errors, spelling, grammar, punctuation, and clarifications of meaning
 * Addition, removal, or significant modification of type concepts (i.e., ecological units)
@@ -12,7 +12,7 @@ Note: Provisional units are proposed new units that nest fully within the CMECS 
 
 Change proposals must meet certain criteria in order to be evaluated and accepted. Prospective submitters should review the [Criteria for the Review of Revisions to CMECS](http://www.ncei.noaa.gov/sites/default/files/2021-10/DSP%20Review%20Criteria%2020140911-2.pdf) and [CMECS Peer-Review Guidelines](http://www.ncei.noaa.gov/sites/default/files/2021-10/CMECS%20Peer-Review%20Guidelines%2020150601-2.pdf) to determine if their change to CMECS is viable. Proposers may then contact the CMECS Implementation Group (ocm.cmecs-ig@noaa.gov) for any clarification of these criteria and for preliminary feedback or their proposal prior to submission.  
    
-# Who can propose changes to CMECS?
+## Who can propose changes to CMECS?
 Anyone can propose changes to CMECS. Most change proposals will likely come from people who have used CMECS in their work and have identified ways that the structure or vocabularies would work better for them.
 
 To propose a change, 
