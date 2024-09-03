@@ -1,4 +1,4 @@
-The NCEI-NOAAGov/cmecs GitHub is archived with [Zenodo](https://about.zenodo.org/)
+The CMECS Catalog GitHub is archived with [Zenodo](https://about.zenodo.org/)
 
 Use the Concept DOI to cite and reference all versions [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.11068368.svg)](https://doi.org/10.5281/zenodo.11068368)
 
